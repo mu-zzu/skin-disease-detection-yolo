@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Derma Vision AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <!-- NAVBAR (same as index) -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" alt="logo">
+            <span>Derma Vision AI</span>
+        </div>
+
+        <div class="nav-links">
+           <a href="/" class="nav-btn">Home</a>
+        <a href="/about" class="nav-btn active">About</a>
+
+        </div>
+    </nav>
+
+    <!-- ABOUT CONTENT -->
+    <section class="about-container">
+        <h1>Derma Vision AI</h1>
+
+        <p>
+            The rapid and accurate diagnosis of skin diseases remains a significant challenge
+            in modern healthcare, particularly in regions with limited access to specialized
+            dermatological services. Derma Vision AI addresses this challenge by
+            leveraging state-of-the-art deep learning techniques to enable automated detection
+            and classification of common human skin diseases.
+        </p>
+
+        <p>
+            The system analyzes real-time skin images captured through digital imaging devices.
+            These images undergo an extensive preprocessing pipeline involving image enhancement,
+            noise reduction, and data augmentation. This ensures robustness against variations in
+            skin tone, lighting conditions, and lesion appearance.
+        </p>
+
+        <p>
+            A YOLOv8-based segmentation model is employed to accurately identify and localize
+            abnormal or infected skin regions. By isolating affected areas, the system minimizes
+            background noise and enhances diagnostic accuracy.
+        </p>
+
+        <p>
+            The segmented regions are then classified using efficient deep learning architectures
+            such as MobileNet,ResNet, and
+            InceptionV3, chosen for their balance of accuracy and computational
+            efficiency. These models enable real-time disease classification, making the system
+            suitable for deployment on mobile and edge devices.
+        </p>
+
+        <p>
+            Derma Vision AI aims to reduce diagnostic delays, support clinical decision-making,
+            and provide accessible preliminary diagnostic assistance in under-resourced or remote
+            healthcare settings. By integrating artificial intelligence into routine healthcare
+            workflows, the project demonstrates the potential of deep learning to revolutionize
+            medical diagnostics and improve patient outcomes through early and accurate detection.
+        </p>
+    </section>
+</body>
+</html>

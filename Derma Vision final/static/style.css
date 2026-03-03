@@ -1,0 +1,300 @@
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(to bottom right,#eef7ffdd,#e8f5ffdd),url("bg.jpg");
+    background-size:cover;
+    background-blend-mode:overlay;
+}
+
+/* NAVBAR */
+.navbar{
+    width:100%;
+    padding:15px 40px;
+    background:white;
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:600;
+    color:#0066cc;
+}
+
+.logo img{width:32px;}
+
+.detect-btn {
+    padding: 10px 25px;
+    background: #407bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+}
+
+.detect-btn:hover{background:#005fcc;}
+
+/* DASHBOARD */
+.dashboard-container{
+    padding:40px;
+    text-align:center;
+}
+
+.title{font-size:36px;font-weight:700;}
+.subtitle{margin-top:-10px;color:#777;}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:260px;
+    border-radius:15px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.1);
+}
+
+.card-icon{
+    width:45px;
+    height:45px;
+    padding:10px;
+    background:#eef1f8;
+    border-radius:10px;
+    margin:auto;
+}
+
+.card-icon img{width:30px;}
+
+.card h3{margin:10px 0;font-size:28px;}
+.card p{margin-top:-5px;color:#777;}
+
+.blue{background:#e3f1ff;}
+.pink{background:#ffe4f1;}
+.green{background:#e3ffec;}
+
+/* UPLOAD */
+.upload-section{
+    margin-top:60px;
+    padding:40px;
+    position:relative;
+    z-index:5;
+}
+
+.upload-icon img{
+    width:70px;
+    margin-bottom:20px;
+    cursor:pointer;
+}
+
+/* RESULT BOX */
+.result-box{
+    margin-top:40px;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    width:80%;
+    max-width:850px;
+    margin-left:auto;
+    margin-right:auto;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.img-row{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:25px;
+    flex-wrap:wrap;
+}
+
+.img-row img{
+    width:260px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.25);
+}
+
+.text-result{
+    margin-top:25px;
+    font-size:18px;
+}
+.upload-detect-btn{
+    margin-bottom:20px;
+}
+.loader{
+    width:16px;
+    height:16px;
+    border:3px solid #fff;
+    border-top:3px solid transparent;
+    border-radius:50%;
+    display:inline-block;
+    margin-left:8px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+/* ================= ABOUT PAGE ================= */
+
+.about-container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-container h1 {
+    color: #0066cc;
+    font-size: 34px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.about-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.about-card {
+    background: #f5fbff;
+    padding: 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    border-left: 5px solid #407bff;
+}
+
+.about-card h3 {
+    margin-top: 0;
+    color: #1e88e5;
+    font-size: 20px;
+}
+
+.about-card p,
+.about-card ul {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.about-card ul {
+    padding-left: 18px;
+}
+/* ================= NAVBAR LINKS ================= */
+
+/* ================= NAVBAR LINKS ================= */
+
+.nav-links {
+    display: flex;
+    gap: 14px;              /* space between Home & About */
+    margin-left: 30px;
+}
+
+/* Common button style */
+.nav-btn {
+    padding: 6px 16px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    color: #0066cc;
+    background: transparent;
+    border: 1.5px solid #0066cc;
+
+    transition: all 0.25s ease;
+}
+
+/* Hover */
+.nav-btn:hover {
+    background: #0066cc;
+    color: #ffffff;
+}
+
+/* Active page */
+.nav-btn.active {
+    background: #0066cc;
+    color: #ffffff;
+    cursor: default;
+}
+/* ================= CHATBOT ================= */
+
+.chatbot-container {
+    width: 360px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.chatbot-header {
+    background: linear-gradient(135deg, #1e88e5, #00acc1);
+    color: #fff;
+    padding: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.chatbot-messages {
+    padding: 12px;
+    height: 240px;
+    overflow-y: auto;
+    font-size: 14px;
+}
+
+.bot-msg {
+    background: #eef6ff;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.user-msg {
+    background: #d1eaff;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    text-align: right;
+}
+
+.chatbot-input {
+    display: flex;
+    border-top: 1px solid #e0e0e0;
+}
+
+.chatbot-input input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.chatbot-input button {
+    background: #407bff;
+    color: white;
+    border: none;
+    padding: 0 16px;
+    cursor: pointer;
+}
